@@ -1,8 +1,32 @@
-﻿.idea/
+﻿# IDE files
+.idea/
 */.idea/
 *.iml
+.vscode/
+
+# Build & backup outputs
 target/
 */target/
+backupsrc/
+*.jar
+
+# Logs
 log/
 logs/
 *.log
+
+# Environment & Secret Configurations
+.env
+.env.*
+!.env.example
+*.properties
+!*.properties.example
+!src/main/resources/log4j.properties
+!config/game.properties
+*.ini
+!*.ini.example
+
+# Database dumps & backups
+*.sql
+*.sql.bak
+*.bak

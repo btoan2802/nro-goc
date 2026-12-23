@@ -1,0 +1,33 @@
+## Database Configuration (copy to config/server.properties and fill in real values)
+server.db.ip=127.0.0.1
+server.db.port=3306
+server.db.name=nro_goc
+server.db.us=YOUR_DB_USER
+server.db.pw=YOUR_DB_PASSWORD
+server.db.maxactive=9999
+
+## Login Server
+login.host=YOUR_SERVER_IP
+login.port=8889
+
+## Game Server
+server.sv=1
+server.port=14446
+server.sv1=Nro Server:YOUR_SERVER_IP:14446:0,0,0
+server.waitlogin=5
+server.maxperip=1500000
+server.maxplayer=15000
+server.expserver=5
+server.debug=false
+api.port=8180
+api.key=YOUR_API_KEY
+
+## HikariCP
+server.hikari.minIdle=5
+server.hikari.poolSize=200
+server.hikari.cachePre=true
+server.hikari.cacheSize=250
+server.hikari.cacheSqlLimit=2048
+
+execute.command=java -jar target/nro-1-jar-with-dependencies.jar
+server.event=4

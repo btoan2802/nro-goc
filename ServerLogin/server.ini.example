@@ -1,0 +1,10 @@
+# ServerLogin Configuration (copy to ServerLogin/server.ini and fill in real values)
+server.port=8889
+db.port=3306
+db.host=127.0.0.1
+db.user=YOUR_DB_USER
+db.password=YOUR_DB_PASSWORD
+db.name=nro_goc
+db.driver=com.mysql.cj.jdbc.Driver
+admin.mode=0
+server.debug=false

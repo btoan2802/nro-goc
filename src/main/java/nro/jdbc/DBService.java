@@ -10,8 +10,8 @@ public class DBService {
     public static String DB_HOST = "localhost";
     public static int DB_PORT = 3306;
     public static String DB_NAME = "nro_goc";
-    public static String DB_USER = "btoan";
-    public static String DB_PASSWORD = "YOUR_DB_PASSWORD";
+    public static String DB_USER = "YOUR_DB_USER";
+    public static String DB_PASSWORD = "";
     public static int MAX_CONN = 5;
     private static final Connection[] connections = new Connection[20];
 
